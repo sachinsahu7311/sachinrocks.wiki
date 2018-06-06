@@ -4,3 +4,23 @@ Advantage
 ``let msg="hello world"``
 so its take always string type if you assign in number its throw error but if you want to assign a number so you can declare like that
 `let msg:string|number="hello world"`
+
+# Let Const
+let is used for block level scopping
+const if you want to declare as immutability
+`const message="hello"`
+message='' //its throwing error as 
+* In a const only object reference is immutability
+example
+`
+const message={
+hello:"hello sourabh"
+}
+message=null; \\that is error
+
+message.hello="sachin" //valid
+`
+
+`
+
+`
