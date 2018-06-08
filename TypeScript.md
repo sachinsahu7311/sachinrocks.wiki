@@ -21,6 +21,8 @@ message=null; \\that is error
 message.hello="sachin" //valid
 `
 
-`
-
-`
+# Arrow Function =>
+* function create our own scope in function
+* when we use arrow function that are not created new scope its taking which the function itself is define
+* typescript internally doing same create var that and assign 
+* if we want to use existing scope so arraow function help us. 
