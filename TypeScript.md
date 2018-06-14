@@ -26,3 +26,18 @@ message.hello="sachin" //valid
 * when we use arrow function that are not created new scope its taking which the function itself is define
 * typescript internally doing same create var that and assign 
 * if we want to use existing scope so arraow function help us. 
+
+# import export
+* export function variable class constant.
+* and use in import file 
+* when we run this we got error require is not deinfe.because javascript convert it to require .
+* type script use common js function to define the module.
+* The browser does not support common js out of box.
+* we can use system js its loading module in common js format.
+* so we have to load js using system.import("js file path")//base path
+* system.config{
+
+}
+
+
+
